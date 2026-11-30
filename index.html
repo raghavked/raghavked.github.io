@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raghav Kedia · Projects</title>
+<meta name="description" content="Raghav Kedia studies Economics and Computer Science at UC Davis and builds products end to end: Basis, Hearth, LMK, Henosis and True Sports Cards.">
+<meta property="og:title" content="Raghav Kedia · Projects">
+<meta property="og:description" content="Econ and CS at UC Davis. Five products, built end to end.">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23182420'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%23f3efe4'%3ERK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+
+<header class="masthead">
+  <div class="wrap masthead-row">
+    <a class="wordmark" href="#top">Raghav Kedia</a>
+    <nav aria-label="Sections">
+      <a href="#index">Index</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="https://github.com/raghavked" rel="me">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero wrap">
+    <p class="kicker">Economics &amp; Computer Science · UC Davis</p>
+    <h1>I build products end&nbsp;to&nbsp;end, from the pricing&nbsp;model to the <em>App&nbsp;Store</em> build.</h1>
+    <p class="lede">
+      I'm Raghav, an undergraduate at UC Davis. Below are five things I've built:
+      a quant desk for GPU compute, a campus network, an AI recommender, a studio
+      where teams share one agent, and a shop's mobile app.
+    </p>
+  </section>
+
+  <section class="wrap" id="index" aria-labelledby="index-h">
+    <div class="section-head">
+      <h2 id="index-h">The index</h2>
+      <p>Five projects, six repositories</p>
+    </div>
+
+    <table class="index">
+      <thead>
+        <tr>
+          <th scope="col">No.</th>
+          <th scope="col">Project</th>
+          <th scope="col">What it is</th>
+          <th scope="col">Built with</th>
+          <th scope="col">Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="num">01</td>
+          <th scope="row"><a href="#basis">Basis</a></th>
+          <td>Quant desk for GPU compute futures</td>
+          <td class="mono">Rust · Python</td>
+          <td><span class="status">Phase 0</span></td>
+        </tr>
+        <tr>
+          <td class="num">02</td>
+          <th scope="row"><a href="#hearth">Hearth</a></th>
+          <td>Realtime campus network for students</td>
+          <td class="mono">React Native · Supabase</td>
+          <td><span class="status live">Live site</span></td>
+        </tr>
+        <tr>
+          <td class="num">03</td>
+          <th scope="row"><a href="#lmk">LMK</a></th>
+          <td>AI-ranked personal recommendations</td>
+          <td class="mono">Next.js · Claude API</td>
+          <td><span class="status">Prototype</span></td>
+        </tr>
+        <tr>
+          <td class="num">04</td>
+          <th scope="row"><a href="#henosis">Henosis</a></th>
+          <td>Studio where a team shares one agent session</td>
+          <td class="mono">TypeScript</td>
+          <td><span class="status">Phase 0</span></td>
+        </tr>
+        <tr>
+          <td class="num">05</td>
+          <th scope="row"><a href="#truesports">True Sports Cards</a></th>
+          <td>Mobile app for a cards and collectibles shop</td>
+          <td class="mono">Expo · Supabase</td>
+          <td><span class="status live">App Store</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="wrap" id="work" aria-labelledby="work-h">
+    <div class="section-head">
+      <h2 id="work-h">The work</h2>
+      <p>What each one does, and what was hard about it</p>
+    </div>
+
+    <article class="entry" id="basis">
+      <div class="entry-no" aria-hidden="true">01</div>
+      <div class="entry-body">
+        <header>
+          <h3>Basis</h3>
+          <p class="tagline">The quant desk for GPU compute as a listed commodity.</p>
+        </header>
+        <p>
+          GPU compute futures are listing on CME and ICE, settled against rival rental
+          indices, while the spot market stays fragmented and noisy. Basis is the
+          intelligence layer for that market: a supply stack and fair-value forward
+          curve, a settlement nowcast with calibrated uncertainty, and a spread engine
+          that includes the compute spark spread against power costs at data-center hubs.
+          A paper desk trades those spreads under hard risk limits.
+        </p>
+        <ul class="points">
+          <li>The ledger uses decimal arithmetic, not floats, and the backtester models fills and enforces risk limits.</li>
+          <li>Runs are reproducible: a content-addressed store, samples pinned by manifest, and a seeded synthetic market.</li>
+          <li>The AWS price-list connector streams about 480&nbsp;MB with bounded memory.</li>
+          <li>Rust and Python share one data contract, checked by both test suites in CI.</li>
+        </ul>
+        <p class="links">
+          <a href="https://github.com/raghavked/tech">Source on GitHub</a>
+        </p>
+      </div>
+      <dl class="sheet">
+        <div><dt>Rust</dt><dd>~10K lines</dd></div>
+        <div><dt>Crates</dt><dd>5</dd></div>
+        <div><dt>Stack</dt><dd>Rust, Python, pandas, GitHub Actions</dd></div>
+        <div><dt>Status</dt><dd>Phase 0, paper trading only</dd></div>
+        <div><dt>Updated</dt><dd>Nov 2026</dd></div>
+      </dl>
+    </article>
+
+    <article class="entry" id="hearth">
+      <div class="entry-no" aria-hidden="true">02</div>
+      <div class="entry-body">
+        <header>
+          <h3>Hearth</h3>
+          <p class="tagline">Your campus, gathered.</p>
+        </header>
+        <p>
+          A realtime communication platform for college students. Every account is
+          verified with a university email, so each campus is a closed community.
+          Add a class and it comes with a chat, a shared calendar, flashcards, notes
+          and study partners. Launching at UC Davis.
+        </p>
+        <ul class="points">
+          <li>The backend is the database: visibility is campus-scoped and enforced in Postgres, not in client code.</li>
+          <li>Chat, DMs, presence, typing indicators, polls and focus sessions are realtime, and messages sent offline queue until the connection returns.</li>
+          <li>Blocking, reporting, a moderation queue, rate limits, account deletion and data export are built in.</li>
+          <li>A Next.js web app handles the landing page, verification and OAuth callbacks.</li>
+        </ul>
+        <p class="links">
+          <a href="https://uhearth.app">uhearth.app</a>
+          <a href="https://github.com/raghavked/Huddl">Source on GitHub</a>
+        </p>
+      </div>
+      <dl class="sheet">
+        <div><dt>TypeScript</dt><dd>~85K lines</dd></div>
+        <div><dt>Migrations</dt><dd>73</dd></div>
+        <div><dt>RLS policies</dt><dd>210+</dd></div>
+        <div><dt>Stack</dt><dd>React Native, Expo, Supabase, Next.js 15, Tailwind 4, Vitest</dd></div>
+        <div><dt>Status</dt><dd>Live site, launching at UC Davis</dd></div>
+        <div><dt>Updated</dt><dd>Oct 2026</dd></div>
+      </dl>
+    </article>
+
+    <article class="entry" id="lmk">
+      <div class="entry-no" aria-hidden="true">03</div>
+      <div class="entry-body">
+        <header>
+          <h3>LMK</h3>
+          <p class="tagline">Let me know: recommendations ranked for you, with reasons.</p>
+        </header>
+        <p>
+          A short taste quiz becomes ranked recommendations across restaurants, movies,
+          TV, YouTube, books and activities. Candidates come from live sources, then an
+          LLM ranking layer scores each one against your taste profile and your friends'
+          ratings and explains why it fits.
+        </p>
+        <ul class="points">
+          <li>The ranker validates the model's structured output, and a deterministic fallback takes over if it is malformed, so the feed never comes back empty.</li>
+          <li>Claude is the primary model, with OpenAI as a fallback. Responses are cached and requests are rate-limited per user.</li>
+          <li>Taste profiles start from the quiz and update with every rating.</li>
+          <li>Groups get polls for choosing together, and Plan My Day builds an itinerary.</li>
+        </ul>
+        <p class="links">
+          <a href="https://github.com/raghavked/lmk">Source on GitHub</a>
+        </p>
+      </div>
+      <dl class="sheet">
+        <div><dt>Data sources</dt><dd>5</dd></div>
+        <div><dt>Clients</dt><dd>3, one backend</dd></div>
+        <div><dt>Stack</dt><dd>Next.js, TypeScript, Tailwind, Supabase, Claude and OpenAI APIs, Capacitor, Expo</dd></div>
+        <div><dt>Status</dt><dd>Working prototype</dd></div>
+        <div><dt>Updated</dt><dd>Oct 2026</dd></div>
+      </dl>
+    </article>
+
+    <article class="entry" id="henosis">
+      <div class="entry-no" aria-hidden="true">04</div>
+      <div class="entry-body">
+        <header>
+          <h3>Henosis</h3>
+          <p class="tagline">The studio where your team and its agents work on one piece.</p>
+        </header>
+        <p>
+          Agents now run for hours and days, but agent products still give the run to
+          one person. Henosis makes the session itself the shared object: anyone on the
+          team can drop in, watch, steer, approve, fork, merge and hand off, and the
+          kernel decides what happens when two people steer at once.
+        </p>
+        <ul class="points">
+          <li>Each session is a hash-chained, branchable log that replays deterministically.</li>
+          <li>Concurrent directives compose by explicit rules, independent of arrival order, backed by a property test.</li>
+          <li>Irreversible tool calls need a quorum of distinct humans, bound to the hash of the exact call.</li>
+          <li>A handoff brief for the incoming driver is computed from the log.</li>
+        </ul>
+        <p class="links">
+          <span class="private">Private repository</span>
+        </p>
+      </div>
+      <dl class="sheet">
+        <div><dt>Layers</dt><dd>Session, fleet, organisation memory</dd></div>
+        <div><dt>Stack</dt><dd>TypeScript, pnpm monorepo, Vitest</dd></div>
+        <div><dt>Status</dt><dd>Phase 0</dd></div>
+        <div><dt>Updated</dt><dd>Oct 2026</dd></div>
+      </dl>
+    </article>
+
+    <article class="entry" id="truesports">
+      <div class="entry-no" aria-hidden="true">05</div>
+      <div class="entry-body">
+        <header>
+          <h3>True Sports Cards</h3>
+          <p class="tagline">A shop's customers, events and media in one app.</p>
+        </header>
+        <p>
+          The mobile app for True Sports Cards &amp; Collectibles. Customers sign in by
+          phone, follow the shop's podcast, video and social feeds, reserve tickets to
+          in-store events, carry a loyalty QR code, and choose notifications by
+          favourite team.
+        </p>
+        <ul class="points">
+          <li>Built with Expo and expo-router, with the design system written as code.</li>
+          <li>A service layer sits in front of every integration, so the screens do not change when a real API replaces mock data.</li>
+          <li>Supabase holds accounts, events, reservations and notification preferences behind row-level security.</li>
+        </ul>
+        <p class="links">
+          <a href="https://github.com/raghavked/truesports-privacy">Privacy policy repository</a>
+          <span class="private">App source is private</span>
+        </p>
+      </div>
+      <dl class="sheet">
+        <div><dt>Platform</dt><dd>iOS, on the App Store</dd></div>
+        <div><dt>Stack</dt><dd>Expo, React Native, TypeScript, Supabase</dd></div>
+        <div><dt>Repositories</dt><dd>2: app, privacy policy</dd></div>
+        <div><dt>Updated</dt><dd>Aug 2026</dd></div>
+      </dl>
+    </article>
+  </section>
+
+  <section class="wrap about" id="about" aria-labelledby="about-h">
+    <div class="section-head">
+      <h2 id="about-h">About</h2>
+      <p>Who is behind these</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          I study Economics and Computer Science at UC Davis. The two meet in most of
+          what I build: Basis prices a new commodity, Hearth and LMK are products with
+          real users to win, and Henosis is a bet on how teams will work with agents.
+        </p>
+        <p>
+          I like owning a product from the schema to the store listing, and I write
+          down the reasoning as I go. Most of these repositories carry their design
+          docs alongside the code.
+        </p>
+      </div>
+      <dl class="toolkit">
+        <div><dt>Languages</dt><dd>TypeScript, Rust, Python, SQL</dd></div>
+        <div><dt>Mobile and web</dt><dd>React Native, Expo, Next.js, React, Tailwind CSS</dd></div>
+        <div><dt>Data and backend</dt><dd>Supabase, Postgres, row-level security, Realtime</dd></div>
+        <div><dt>AI</dt><dd>Claude and OpenAI APIs, structured output, ranking</dd></div>
+        <div><dt>Practice</dt><dd>Vitest, GitHub Actions, EAS, design systems</dd></div>
+      </dl>
+    </div>
+  </section>
+
+</main>
+
+<footer class="colophon">
+  <div class="wrap colophon-row">
+    <p class="signoff">Want to talk about any of these?</p>
+    <a class="cta" href="https://github.com/raghavked" rel="me">github.com/raghavked</a>
+    <p class="fine">© <span id="year">2026</span> Raghav Kedia · Davis, California</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
