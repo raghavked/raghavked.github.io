@@ -3,310 +3,333 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Raghav Kedia · Projects</title>
-<meta name="description" content="Raghav Kedia studies Economics and Computer Science at UC Davis and builds products end to end: Basis, Hearth, LMK, Henosis and True Sports Cards.">
-<meta property="og:title" content="Raghav Kedia · Projects">
-<meta property="og:description" content="Econ and CS at UC Davis. Five products, built end to end.">
+<title>Raghav Kedia · AI Product Builder</title>
+<meta name="description" content="Raghav Kedia is a founder and engineer who takes AI products from concept to production. Projects, experience and contact details.">
+<meta property="og:title" content="Raghav Kedia · AI Product Builder">
+<meta property="og:description" content="Founder and engineer who takes AI products from concept to production.">
 <meta property="og:type" content="website">
-<meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23182420'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%23f3efe4'%3ERK%3C/text%3E%3C/svg%3E">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#151312">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f46c38'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-weight='800' font-size='28' text-anchor='middle' fill='%23151312'%3ERK%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<a class="skip" href="#work">Skip to projects</a>
+<a class="skip" href="#projects">Skip to projects</a>
 
-<header class="masthead">
-  <div class="wrap masthead-row">
-    <a class="wordmark" href="#top">Raghav Kedia</a>
-    <nav aria-label="Sections">
-      <a href="#index">Index</a>
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="https://github.com/raghavked" rel="me">GitHub</a>
-    </nav>
-  </div>
-</header>
+<nav class="dock" aria-label="Sections">
+  <a href="#top">Home</a>
+  <a href="#projects">Projects</a>
+  <a href="#experience">Experience</a>
+  <a href="#toolkit">Toolkit</a>
+  <a href="#contact">Contact</a>
+</nav>
 
-<main id="top">
+<div class="shell">
 
-  <section class="hero wrap">
-    <p class="kicker">Economics &amp; Computer Science · UC Davis</p>
-    <h1>I build products end&nbsp;to&nbsp;end, from the pricing&nbsp;model to the <em>App&nbsp;Store</em> build.</h1>
-    <p class="lede">
-      I'm Raghav, an undergraduate at UC Davis. Below are five things I've built:
-      a quant desk for GPU compute, a campus network, an AI recommender, a studio
-      where teams share one agent, and a shop's mobile app.
-    </p>
-  </section>
-
-  <section class="wrap" id="index" aria-labelledby="index-h">
-    <div class="section-head">
-      <h2 id="index-h">The index</h2>
-      <p>Five projects, six repositories</p>
+  <aside class="card" aria-label="Profile">
+    <div class="portrait" aria-hidden="true">
+      <span>RK</span>
+      <svg class="spark" viewBox="0 0 48 48"><path fill="currentColor" d="M24 0c1.6 12.800 9.6 20.800 24 24-14.400 3.200-22.400 11.200-24 24-1.600-12.800-9.600-20.800-24-24C14.400 20.800 22.400 12.800 24 0Z"/></svg>
     </div>
-
-    <table class="index">
-      <thead>
-        <tr>
-          <th scope="col">No.</th>
-          <th scope="col">Project</th>
-          <th scope="col">What it is</th>
-          <th scope="col">Built with</th>
-          <th scope="col">Status</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td class="num">01</td>
-          <th scope="row"><a href="#basis">Basis</a></th>
-          <td>Quant desk for GPU compute futures</td>
-          <td class="mono">Rust · Python</td>
-          <td><span class="status">Phase 0</span></td>
-        </tr>
-        <tr>
-          <td class="num">02</td>
-          <th scope="row"><a href="#hearth">Hearth</a></th>
-          <td>Realtime campus network for students</td>
-          <td class="mono">React Native · Supabase</td>
-          <td><span class="status live">Live site</span></td>
-        </tr>
-        <tr>
-          <td class="num">03</td>
-          <th scope="row"><a href="#lmk">LMK</a></th>
-          <td>AI-ranked personal recommendations</td>
-          <td class="mono">Next.js · Claude API</td>
-          <td><span class="status">Prototype</span></td>
-        </tr>
-        <tr>
-          <td class="num">04</td>
-          <th scope="row"><a href="#henosis">Henosis</a></th>
-          <td>Studio where a team shares one agent session</td>
-          <td class="mono">TypeScript</td>
-          <td><span class="status">Phase 0</span></td>
-        </tr>
-        <tr>
-          <td class="num">05</td>
-          <th scope="row"><a href="#truesports">True Sports Cards</a></th>
-          <td>Mobile app for a cards and collectibles shop</td>
-          <td class="mono">Expo · Supabase</td>
-          <td><span class="status live">App Store</span></td>
-        </tr>
-      </tbody>
-    </table>
-  </section>
-
-  <section class="wrap" id="work" aria-labelledby="work-h">
-    <div class="section-head">
-      <h2 id="work-h">The work</h2>
-      <p>What each one does, and what was hard about it</p>
+    <p class="card-name">Raghav Kedia</p>
+    <p class="card-role">AI Product Builder · Founder · Engineer</p>
+    <p class="card-bio">A founder and engineer who takes AI products from concept to production.</p>
+    <p class="card-loc">Roseville, CA</p>
+    <div class="socials">
+      <a href="https://github.com/raghavked" rel="me" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg></a>
+      <a href="https://www.linkedin.com/in/raghav-kedia-169a42279" rel="me" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.05c.53-1 1.83-1.75 3.4-1.75 3.6 0 4.25 2.2 4.25 5.3v5.95h-4v-5.3c0-1.25-.02-2.9-1.85-2.9-1.85 0-2.15 1.4-2.15 2.8v5.4h-3.5v-11Z"/></svg></a>
+      <a href="mailto:raghavkedia6177@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3.5 6.5h17v11h-17zM4 7l8 6 8-6"/></svg></a>
+      <a href="tel:+19163055667" aria-label="Phone"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A15.5 15.5 0 0 1 4.500 5.500a2 2 0 0 1 2-2Z"/></svg></a>
     </div>
+  </aside>
 
-    <article class="entry" id="basis">
-      <div class="entry-no" aria-hidden="true">01</div>
-      <div class="entry-body">
-        <header>
-          <h3>Basis</h3>
-          <p class="tagline">The quant desk for GPU compute as a listed commodity.</p>
-        </header>
-        <p>
-          GPU compute futures are listing on CME and ICE, settled against rival rental
-          indices, while the spot market stays fragmented and noisy. Basis is the
-          intelligence layer for that market: a supply stack and fair-value forward
-          curve, a settlement nowcast with calibrated uncertainty, and a spread engine
-          that includes the compute spark spread against power costs at data-center hubs.
-          A paper desk trades those spreads under hard risk limits.
-        </p>
-        <ul class="points">
-          <li>The ledger uses decimal arithmetic, not floats, and the backtester models fills and enforces risk limits.</li>
-          <li>Runs are reproducible: a content-addressed store, samples pinned by manifest, and a seeded synthetic market.</li>
-          <li>The AWS price-list connector streams about 480&nbsp;MB with bounded memory.</li>
-          <li>Rust and Python share one data contract, checked by both test suites in CI.</li>
-        </ul>
-        <p class="links">
-          <a href="https://github.com/raghavked/tech">Source on GitHub</a>
-        </p>
-      </div>
-      <dl class="sheet">
-        <div><dt>Rust</dt><dd>~10K lines</dd></div>
-        <div><dt>Crates</dt><dd>5</dd></div>
-        <div><dt>Stack</dt><dd>Rust, Python, pandas, GitHub Actions</dd></div>
-        <div><dt>Status</dt><dd>Phase 0, paper trading only</dd></div>
-        <div><dt>Updated</dt><dd>Nov 2026</dd></div>
+  <main id="top">
+
+    <section class="hero">
+      <h1>AI Product <span>Builder</span></h1>
+      <p class="lede">
+        I have shipped a live iOS app, a live campus platform and an LLM-ranked recommendation
+        product, and I am building AI products in computer vision, human verification and
+        multi-agent collaboration. My background spans quantitative research at Two Sigma and
+        backend engineering at Salesforce.
+      </p>
+      <dl class="stats">
+        <div><dt>Products built</dt><dd>9</dd></div>
+        <div><dt>Downloads at ByteLearn</dt><dd>10K+</dd></div>
+        <div><dt>Students tutored</dt><dd>200+</dd></div>
       </dl>
-    </article>
-
-    <article class="entry" id="hearth">
-      <div class="entry-no" aria-hidden="true">02</div>
-      <div class="entry-body">
-        <header>
-          <h3>Hearth</h3>
-          <p class="tagline">Your campus, gathered.</p>
-        </header>
-        <p>
-          A realtime communication platform for college students. Every account is
-          verified with a university email, so each campus is a closed community.
-          Add a class and it comes with a chat, a shared calendar, flashcards, notes
-          and study partners. Launching at UC Davis.
-        </p>
-        <ul class="points">
-          <li>The backend is the database: visibility is campus-scoped and enforced in Postgres, not in client code.</li>
-          <li>Chat, DMs, presence, typing indicators, polls and focus sessions are realtime, and messages sent offline queue until the connection returns.</li>
-          <li>Blocking, reporting, a moderation queue, rate limits, account deletion and data export are built in.</li>
-          <li>A Next.js web app handles the landing page, verification and OAuth callbacks.</li>
-        </ul>
-        <p class="links">
-          <a href="https://uhearth.app">uhearth.app</a>
-          <a href="https://github.com/raghavked/Huddl">Source on GitHub</a>
-        </p>
+      <div class="duo">
+        <a class="feature orange" href="#projects">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.500" stroke-linejoin="round" d="M24 6 42 15 24 24 6 15Zm-18 18 18 9 18-9M6 33l18 9 18-9"/></svg>
+          <span>AI products, from concept to production</span>
+          <i aria-hidden="true">↗</i>
+        </a>
+        <a class="feature lime" href="#toolkit">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" d="m16 14-10 10 10 10m16-20 10 10-10 10M27 8l-6 32"/></svg>
+          <span>Python, Rust, TypeScript, C++</span>
+          <i aria-hidden="true">↗</i>
+        </a>
       </div>
-      <dl class="sheet">
-        <div><dt>TypeScript</dt><dd>~85K lines</dd></div>
-        <div><dt>Migrations</dt><dd>73</dd></div>
-        <div><dt>RLS policies</dt><dd>210+</dd></div>
-        <div><dt>Stack</dt><dd>React Native, Expo, Supabase, Next.js 15, Tailwind 4, Vitest</dd></div>
-        <div><dt>Status</dt><dd>Live site, launching at UC Davis</dd></div>
-        <div><dt>Updated</dt><dd>Oct 2026</dd></div>
-      </dl>
-    </article>
+    </section>
 
-    <article class="entry" id="lmk">
-      <div class="entry-no" aria-hidden="true">03</div>
-      <div class="entry-body">
-        <header>
-          <h3>LMK</h3>
-          <p class="tagline">Let me know: recommendations ranked for you, with reasons.</p>
-        </header>
-        <p>
-          A short taste quiz becomes ranked recommendations across restaurants, movies,
-          TV, YouTube, books and activities. Candidates come from live sources, then an
-          LLM ranking layer scores each one against your taste profile and your friends'
-          ratings and explains why it fits.
-        </p>
-        <ul class="points">
-          <li>The ranker validates the model's structured output, and a deterministic fallback takes over if it is malformed, so the feed never comes back empty.</li>
-          <li>Claude is the primary model, with OpenAI as a fallback. Responses are cached and requests are rate-limited per user.</li>
-          <li>Taste profiles start from the quiz and update with every rating.</li>
-          <li>Groups get polls for choosing together, and Plan My Day builds an itinerary.</li>
-        </ul>
-        <p class="links">
-          <a href="https://github.com/raghavked/lmk">Source on GitHub</a>
-        </p>
+    <section id="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h">Recent <span>Projects</span></h2>
+      <p class="hint">Select a project to read more.</p>
+      <div class="projects">
+      <details class="project" id="truesports">
+        <summary>
+          <span class="tile" aria-hidden="true">TS</span>
+          <span class="p-main">
+            <span class="p-name">True Sports</span>
+            <span class="p-tag">A card shop's customers, events and media in one iOS app.</span>
+          </span>
+          <span class="chip live">On the App Store</span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </summary>
+        <div class="p-detail">
+          <p>The mobile app for True Sports Cards &amp; Collectibles, live on the App Store with a web Owner Dashboard on a shared backend. Customers sign in by phone, follow the shop's podcast, video and social feeds, reserve tickets to in-store events, and carry a loyalty QR code.</p>
+          <ul class="points"><li>Content and event changes ship server-side, so the shop never waits on an app resubmission.</li><li>A service layer sits in front of every integration, so screens do not change when a real API replaces mock data.</li><li>Supabase holds accounts, events, reservations and notification preferences behind row-level security.</li><li>Android release in preparation.</li></ul>
+          <p class="stack">Expo · React Native · TypeScript · Supabase</p>
+          <p class="links"><a href="https://github.com/raghavked/truesports-privacy">Privacy policy repo</a><span class="private">App source is private</span></p>
+        </div>
+      </details>
+      <details class="project" id="hearth">
+        <summary>
+          <span class="tile" aria-hidden="true">HE</span>
+          <span class="p-main">
+            <span class="p-name">Hearth</span>
+            <span class="p-tag">Your campus, gathered. A realtime, university-verified campus app.</span>
+          </span>
+          <span class="chip live">Live at uhearth.app</span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </summary>
+        <div class="p-detail">
+          <p>Every account is verified with a university email, so each campus is a closed community. Add a class and it comes with a chat, a shared calendar, flashcards, notes and study partners. Launching at UC Davis.</p>
+          <ul class="points"><li>The security model is enforced in Postgres: 210+ row-level security policies across 73 migrations.</li><li>About 85K lines of strict TypeScript in the native app.</li><li>Chat, DMs, presence, polls and focus sessions are realtime, and messages sent offline queue until the connection returns.</li><li>Blocking, reporting, a moderation queue, rate limits, account deletion and data export are built in.</li></ul>
+          <p class="stack">React Native · Expo · Supabase · Next.js 15 · Tailwind 4 · Vitest</p>
+          <p class="links"><a href="https://uhearth.app">uhearth.app</a><a href="https://github.com/raghavked/Huddl">Source</a></p>
+        </div>
+      </details>
+      <details class="project" id="lmk">
+        <summary>
+          <span class="tile" aria-hidden="true">LM</span>
+          <span class="p-main">
+            <span class="p-name">LMK</span>
+            <span class="p-tag">LLM-ranked recommendations, with the reason each one fits.</span>
+          </span>
+          <span class="chip">Built</span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </summary>
+        <div class="p-detail">
+          <p>A short taste quiz becomes ranked recommendations across restaurants, movies, TV, books and activities. Candidates come from live source APIs, then an LLM ranking layer scores each one against your learned taste profile and your friends' ratings.</p>
+          <ul class="points"><li>The ranker validates the model's structured output, and a deterministic fallback takes over if it is malformed.</li><li>Inference cost is controlled with response caching and per-user rate limits.</li><li>Claude is the primary model, with OpenAI as a fallback.</li><li>Three clients share one backend: web, Capacitor and a native Expo app.</li></ul>
+          <p class="stack">Next.js · TypeScript · Supabase · Claude API · Capacitor · Expo</p>
+          <p class="links"><a href="https://github.com/raghavked/lmk">Source</a></p>
+        </div>
+      </details>
+      <details class="project" id="basis">
+        <summary>
+          <span class="tile" aria-hidden="true">BA</span>
+          <span class="p-main">
+            <span class="p-name">Basis</span>
+            <span class="p-tag">A quant research desk for GPU compute futures.</span>
+          </span>
+          <span class="chip">Phase 0</span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </summary>
+        <div class="p-detail">
+          <p>GPU compute is becoming a listed commodity. Basis models that market: a fair-value forward curve, settlement nowcasts with prediction intervals, a spread engine that includes the compute spark spread against power costs, and a paper-trading backtester with hard risk limits.</p>
+          <ul class="points"><li>A Rust workspace of about 10K lines across five crates.</li><li>The ledger uses decimal arithmetic, not floats.</li><li>Runs are reproducible: a content-addressed store and a seeded synthetic market.</li><li>Rust and Python share one data contract, checked by both test suites in CI.</li></ul>
+          <p class="stack">Rust · Python · pandas · GitHub Actions</p>
+          <p class="links"><a href="https://github.com/raghavked/tech">Source</a></p>
+        </div>
+      </details>
+      <details class="project" id="henosis">
+        <summary>
+          <span class="tile" aria-hidden="true">HN</span>
+          <span class="p-main">
+            <span class="p-name">Henosis</span>
+            <span class="p-tag">Multiplayer agent collaboration: one agent session, many humans.</span>
+          </span>
+          <span class="chip">In development</span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </summary>
+        <div class="p-detail">
+          <p>Agents now run for hours and days, but agent products still give the run to one person. Henosis makes the session itself the shared object: anyone on the team can drop in, watch, steer, approve, fork, merge and hand off.</p>
+          <ul class="points"><li>Each session is a hash-chained, branchable log that replays deterministically.</li><li>Concurrent directives compose by explicit rules, independent of arrival order.</li><li>Irreversible tool calls need a quorum of distinct humans.</li></ul>
+          <p class="stack">TypeScript · pnpm monorepo · Vitest</p>
+          <p class="links"><span class="private">Private repository</span></p>
+        </div>
+      </details>
+      <details class="project" id="tell">
+        <summary>
+          <span class="tile" aria-hidden="true">TE</span>
+          <span class="p-main">
+            <span class="p-name">Tell</span>
+            <span class="p-tag">A human-verification and anti-bot API.</span>
+          </span>
+          <span class="chip">In development</span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </summary>
+        <div class="p-detail">
+          <p>Companies integrate Tell to confirm that a real person is on the other end of a call, message or transaction.</p>
+          
+          <p class="stack">Supabase · Vercel</p>
+          
+        </div>
+      </details>
+      <details class="project" id="helios">
+        <summary>
+          <span class="tile" aria-hidden="true">HL</span>
+          <span class="p-main">
+            <span class="p-name">Helios</span>
+            <span class="p-tag">An AI spatial knowledge engine: 2D diagrams into interactive 3D.</span>
+          </span>
+          <span class="chip">In development</span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </summary>
+        <div class="p-detail">
+          <p>Helios turns 2D technical and educational diagrams into interactive 3D models using SAM 2, Depth Anything and related vision models. Product targets are defined for latency, segmentation accuracy and AR frame rate.</p>
+          
+          <p class="stack">SAM 2 · Depth Anything · Computer vision</p>
+          
+        </div>
+      </details>
+      <details class="project" id="dozey">
+        <summary>
+          <span class="tile" aria-hidden="true">DZ</span>
+          <span class="p-main">
+            <span class="p-name">Dozey</span>
+            <span class="p-tag">A vaccination-records EHR built on HL7 FHIR R4.</span>
+          </span>
+          <span class="chip">In development</span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </summary>
+        <div class="p-detail">
+          <p>An electronic health record for vaccination data, built on the HL7 FHIR R4 standard, with regulatory planning for ONC certification.</p>
+          
+          <p class="stack">HL7 FHIR R4</p>
+          
+        </div>
+      </details>
+      <details class="project" id="ascent">
+        <summary>
+          <span class="tile" aria-hidden="true">AS</span>
+          <span class="p-main">
+            <span class="p-name">Ascent</span>
+            <span class="p-tag">A gamified STEM learning product.</span>
+          </span>
+          <span class="chip">Prototype</span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </summary>
+        <div class="p-detail">
+          <p>A learning product that teaches STEM through play, with a React prototype and a browser game build.</p>
+          
+          <p class="stack">React</p>
+          
+        </div>
+      </details>
       </div>
-      <dl class="sheet">
-        <div><dt>Data sources</dt><dd>5</dd></div>
-        <div><dt>Clients</dt><dd>3, one backend</dd></div>
-        <div><dt>Stack</dt><dd>Next.js, TypeScript, Tailwind, Supabase, Claude and OpenAI APIs, Capacitor, Expo</dd></div>
-        <div><dt>Status</dt><dd>Working prototype</dd></div>
-        <div><dt>Updated</dt><dd>Oct 2026</dd></div>
-      </dl>
-    </article>
+    </section>
 
-    <article class="entry" id="henosis">
-      <div class="entry-no" aria-hidden="true">04</div>
-      <div class="entry-body">
-        <header>
-          <h3>Henosis</h3>
-          <p class="tagline">The studio where your team and its agents work on one piece.</p>
-        </header>
-        <p>
-          Agents now run for hours and days, but agent products still give the run to
-          one person. Henosis makes the session itself the shared object: anyone on the
-          team can drop in, watch, steer, approve, fork, merge and hand off, and the
-          kernel decides what happens when two people steer at once.
-        </p>
-        <ul class="points">
-          <li>Each session is a hash-chained, branchable log that replays deterministically.</li>
-          <li>Concurrent directives compose by explicit rules, independent of arrival order, backed by a property test.</li>
-          <li>Irreversible tool calls need a quorum of distinct humans, bound to the hash of the exact call.</li>
-          <li>A handoff brief for the incoming driver is computed from the log.</li>
-        </ul>
-        <p class="links">
-          <span class="private">Private repository</span>
-        </p>
+    <section id="experience" aria-labelledby="exp-h">
+      <h2 id="exp-h">Work <span>Experience</span></h2>
+      <div class="rows">
+      <article class="row">
+        <div class="row-head"><h3>Independent Startup Studio</h3><span class="when">Ongoing</span></div>
+        <p class="role">Founder &amp; Product Lead (solo) · Davis / Roseville, CA</p>
+        <p>I define, design and build each product end to end: problem selection, product requirements, brand and design system, architecture and launch.</p>
+      </article>
+      <article class="row">
+        <div class="row-head"><h3>Salesforce</h3><span class="when">Sep 2025 – Mar 2026</span></div>
+        <p class="role">Software Engineering Intern · San Francisco, CA (Hybrid)</p>
+        <p>Developed backend services and APIs serving 100K+ daily requests for enterprise clients. Built Python and Java automation pipelines that increased data processing speed by 28%, and delivered 3 product features on schedule for the Q4 release.</p>
+      </article>
+      <article class="row">
+        <div class="row-head"><h3>Two Sigma</h3><span class="when">Summer 2025</span></div>
+        <p class="role">Quantitative Research Intern · New York, NY</p>
+        <p>Designed and backtested systematic trading models in Python and C++ for equities and derivatives, improving signal accuracy by 12% over baseline. Stress-tested portfolios across macroeconomic scenarios, contributing to a 15% reduction in simulated drawdowns.</p>
+      </article>
+      <article class="row">
+        <div class="row-head"><h3>ByteLearn AI Math Tutor</h3><span class="when">Jan 2022 – Aug 2024</span></div>
+        <p class="role">Head Programmer &amp; North America Sales Lead · Remote</p>
+        <p>Promoted from intern to head programmer and led a 5-person team building adaptive, AI-powered math tutoring software. Cut response latency by 40% and grew the product to 10,000+ downloads alongside a U.S. go-to-market sales strategy.</p>
+      </article>
+      <article class="row">
+        <div class="row-head"><h3>Independent Tutoring Company</h3><span class="when">May 2022 – Present</span></div>
+        <p class="role">Founder &amp; Director · Sacramento / Roseville, CA</p>
+        <p>Founded and scaled a tutoring business to 200+ active students and a 5-person teaching staff, with curriculum in advanced mathematics, machine learning and quantitative finance. 30% annual revenue growth.</p>
+      </article>
       </div>
-      <dl class="sheet">
-        <div><dt>Layers</dt><dd>Session, fleet, organisation memory</dd></div>
-        <div><dt>Stack</dt><dd>TypeScript, pnpm monorepo, Vitest</dd></div>
-        <div><dt>Status</dt><dd>Phase 0</dd></div>
-        <div><dt>Updated</dt><dd>Oct 2026</dd></div>
-      </dl>
-    </article>
+    </section>
 
-    <article class="entry" id="truesports">
-      <div class="entry-no" aria-hidden="true">05</div>
-      <div class="entry-body">
-        <header>
-          <h3>True Sports Cards</h3>
-          <p class="tagline">A shop's customers, events and media in one app.</p>
-        </header>
-        <p>
-          The mobile app for True Sports Cards &amp; Collectibles. Customers sign in by
-          phone, follow the shop's podcast, video and social feeds, reserve tickets to
-          in-store events, carry a loyalty QR code, and choose notifications by
-          favourite team.
-        </p>
-        <ul class="points">
-          <li>Built with Expo and expo-router, with the design system written as code.</li>
-          <li>A service layer sits in front of every integration, so the screens do not change when a real API replaces mock data.</li>
-          <li>Supabase holds accounts, events, reservations and notification preferences behind row-level security.</li>
-        </ul>
-        <p class="links">
-          <a href="https://github.com/raghavked/truesports-privacy">Privacy policy repository</a>
-          <span class="private">App source is private</span>
-        </p>
+    <section id="education" aria-labelledby="edu-h">
+      <h2 id="edu-h">Education <span>&amp; Scores</span></h2>
+      <div class="rows">
+      <article class="row">
+        <div class="row-head"><h3>University of California, Davis</h3><span class="when">Expected June 2027</span></div>
+        <p class="role">B.A. in Economics and Computer Science · Davis, CA</p>
+        <p>Coursework includes econometrics, statistical data science, probability, real analysis and linear algebra.</p>
+      </article>
+      <article class="row">
+        <div class="row-head"><h3>University of North Dakota</h3><span class="when">August 2025</span></div>
+        <p class="role">B.S. in Mathematics · Grand Forks, ND</p>
+        <p>GRE 337/340, with 170/170 Quantitative. GRE Mathematics Subject Test 910/990 (96th percentile).</p>
+      </article>
       </div>
-      <dl class="sheet">
-        <div><dt>Platform</dt><dd>iOS, on the App Store</dd></div>
-        <div><dt>Stack</dt><dd>Expo, React Native, TypeScript, Supabase</dd></div>
-        <div><dt>Repositories</dt><dd>2: app, privacy policy</dd></div>
-        <div><dt>Updated</dt><dd>Aug 2026</dd></div>
-      </dl>
-    </article>
-  </section>
+    </section>
 
-  <section class="wrap about" id="about" aria-labelledby="about-h">
-    <div class="section-head">
-      <h2 id="about-h">About</h2>
-      <p>Who is behind these</p>
-    </div>
-    <div class="about-grid">
-      <div class="about-text">
-        <p>
-          I study Economics and Computer Science at UC Davis. The two meet in most of
-          what I build: Basis prices a new commodity, Hearth and LMK are products with
-          real users to win, and Henosis is a bet on how teams will work with agents.
-        </p>
-        <p>
-          I like owning a product from the schema to the store listing, and I write
-          down the reasoning as I go. Most of these repositories carry their design
-          docs alongside the code.
-        </p>
+    <section id="toolkit" aria-labelledby="tool-h">
+      <h2 id="tool-h">Core <span>Toolkit</span></h2>
+      <div class="tools"><div class="tool"><span class="tool-k">AI product</span><span class="tool-v">0-to-1 strategy, LLM application design, AI cost controls, user-facing AI UX</span></div><div class="tool"><span class="tool-k">AI / ML</span><span class="tool-v">Claude API, SAM 2, Depth Anything, Grounding DINO, CLIP, OCR, ranking</span></div><div class="tool"><span class="tool-k">Languages</span><span class="tool-v">Python, C++, Rust, TypeScript, Java, SQL</span></div><div class="tool"><span class="tool-k">Frameworks</span><span class="tool-v">FastAPI, Next.js, React, React Native / Expo</span></div><div class="tool"><span class="tool-k">Data and infra</span><span class="tool-v">Postgres / Supabase, Vercel, GitHub Actions</span></div><div class="tool"><span class="tool-k">Leadership</span><span class="tool-v">Team leadership, Agile delivery, sales strategy, public speaking, fundraising</span></div></div>
+    </section>
+
+    <section id="beyond" aria-labelledby="beyond-h">
+      <h2 id="beyond-h">Leadership <span>&amp; Speaking</span></h2>
+      <div class="rows">
+      <article class="row">
+        <div class="row-head"><h3>Youth Investing &amp; Financial Literacy Nonprofits</h3></div>
+        <p class="role">Co-Founder · Northern California</p>
+        <p>Raised $96K to fund financial education for 50+ individuals living in shelters.</p>
+      </article>
+      <article class="row">
+        <div class="row-head"><h3>TEDx Youth Events</h3></div>
+        <p class="role">Keynote Speaker · Northern California</p>
+        <p>Delivered keynote talks on artificial intelligence, mathematics and investing.</p>
+      </article>
+      <article class="row">
+        <div class="row-head"><h3>Quantitative Portfolio Management</h3><span class="when">High school – Present</span></div>
+        <p class="role">Independent · Python, equities, options</p>
+        <p>I independently manage a $200K equity and derivatives portfolio using quantitative models.</p>
+      </article>
       </div>
-      <dl class="toolkit">
-        <div><dt>Languages</dt><dd>TypeScript, Rust, Python, SQL</dd></div>
-        <div><dt>Mobile and web</dt><dd>React Native, Expo, Next.js, React, Tailwind CSS</dd></div>
-        <div><dt>Data and backend</dt><dd>Supabase, Postgres, row-level security, Realtime</dd></div>
-        <div><dt>AI</dt><dd>Claude and OpenAI APIs, structured output, ranking</dd></div>
-        <div><dt>Practice</dt><dd>Vitest, GitHub Actions, EAS, design systems</dd></div>
-      </dl>
-    </div>
-  </section>
+    </section>
 
-</main>
+    <section id="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Let's Work <span>Together</span></h2>
+      <div class="contact">
+        <a href="mailto:raghavkedia6177@gmail.com"><span class="c-k">Email</span><span class="c-v">raghavkedia6177@gmail.com</span><i aria-hidden="true">↗</i></a>
+        <a href="tel:+19163055667"><span class="c-k">Phone</span><span class="c-v">(916) 305-5667</span><i aria-hidden="true">↗</i></a>
+        <a href="https://www.linkedin.com/in/raghav-kedia-169a42279" rel="me"><span class="c-k">LinkedIn</span><span class="c-v">in/raghav-kedia-169a42279</span><i aria-hidden="true">↗</i></a>
+        <a href="https://github.com/raghavked" rel="me"><span class="c-k">GitHub</span><span class="c-v">github.com/raghavked</span><i aria-hidden="true">↗</i></a>
+      </div>
+    </section>
 
-<footer class="colophon">
-  <div class="wrap colophon-row">
-    <p class="signoff">Want to talk about any of these?</p>
-    <a class="cta" href="https://github.com/raghavked" rel="me">github.com/raghavked</a>
-    <p class="fine">© <span id="year">2026</span> Raghav Kedia · Davis, California</p>
-  </div>
-</footer>
+    <footer>© <span id="year">2026</span> Raghav Kedia</footer>
+  </main>
+</div>
 
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
+  // Open a project when it is linked to directly, e.g. #hearth
+  function openTarget() {
+    var el = location.hash && document.getElementById(location.hash.slice(1));
+    if (el && el.tagName === 'DETAILS') el.open = true;
+  }
+  window.addEventListener('hashchange', openTarget); openTarget();
 </script>
 </body>
 </html>
